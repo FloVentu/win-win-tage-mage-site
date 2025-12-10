@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les offres de préparation win-win – win-win Tage Mage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-content">
+    <div class="logo">win-win Tage Mage</div>
+    <nav class="main-nav">
+      <a href="index.html">Accueil</a>
+      <a href="offres.html">Offres</a>
+      <a href="ressources.html">Contenu gratuit</a>
+      <a href="blog.html">Blog</a>
+      <a href="login.html" class="btn-nav">Espace utilisateur</a>
+      <a href="contact.html" class="btn-nav-secondary">Contact</a>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main>
+  <!-- TITRE + INTRO -->
+  <section class="section section-alt">
+    <div class="container">
+      <h1 class="page-title center">Les offres de préparation win-win</h1>
+      <p class="section-subtitle">
+        Les cours les moins chers du marché. Tu payes si tu réussis.
+      </p>
+
+      <!-- 1. COURS INDIVIDUELS -->
+      <h2 class="section-heading heading-level-1">
+        Cours individuels à 15 €/h
+      </h2>
+      <p class="section-lead">
+        Tous les cours sont individuels, en présentiel à Paris ou en ligne.
+      </p>
+
+      <div class="grid-2">
+        <!-- Carte gauche : Cours individuels -->
+        <div class="card pricing-card text-justify">
+          <h3>Cours individuels</h3>
+          <p>
+            Cours en face-à-face, adaptés à ton niveau et à ton calendrier. On cible en priorité les sous-tests qui ont le plus d’impact sur ton score.
+          </p>
+        </div>
+
+        <!-- Carte droite : Forfaits -->
+        <div class="card pricing-card text-justify">
+          <h3>Forfaits</h3>
+          <ul>
+            <li>Forfait 10 heures sur 4 semaines → 140 €</li>
+            <li>Forfait 20h sur 4 semaines → 250 €</li>
+          </ul>
+          <p>
+            La remise est effective uniquement si le forfait est payé à l’avance.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. RÉMUNÉRATION À LA RÉUSSITE -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-heading heading-level-2">
+        Une partie de la rémunération dépend de ton score
+      </h2>
+      <p class="section-lead">
+        Si ton score reste sous les 300 points, tu ne payes que les heures de cours.
+      </p>
+
+      <div class="grid-3">
+        <!-- Principe général -->
+        <div class="card pricing-card">
+          <h3>Principe général</h3>
+          <ul>
+            <li>La rémunération à la réussite dépend de ton score Tage Mage.</li>
+            <li>En dessous de 300 points, aucune partie variable n’est due.</li>
+            <li>Au-delà, chaque point est valorisé selon une grille définie.</li>
+          </ul>
+        </div>
+
+        <!-- Multi-passages -->
+        <div class="card pricing-card text-justify">
+          <h3>Multi-passages</h3>
+          <p>
+            En cas de 2ᵉ, 3ᵉ ou 4ᵉ passage, la partie variable est calculée uniquement sur les points gagnés au-dessus de ton premier score.
+          </p>
+          <p>
+            L’idée est de valoriser la progression, pas de te faire payer plusieurs fois pour le même niveau.
+          </p>
+        </div>
+
+        <!-- Alignement d’intérêt -->
+        <div class="card pricing-card text-justify">
+          <h3>Alignement d’intérêt</h3>
+          <p>
+            Le modèle win-win évite que la préparation se transforme en course aux heures. L’objectif est que tu progresses vite et efficacement.
+          </p>
+          <p>
+            Comme une partie de la rémunération dépend de ton score, tu ne prends pas seul le risque de te préparer sérieusement au Tage Mage.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SIMULATEUR -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-heading heading-level-3">
+        Simule le coût de ta préparation
+      </h2>
+      <p class="section-lead">
+        Utilise les curseurs pour choisir un nombre d’heures de cours et un score Tage Mage. Le calcul est fait avec le tarif standard (15€/h) et la rémunération à la réussite.
+      </p>
+
+      <div class="card">
+        <div class="slider-row">
+          <label for="hoursRange">
+            Nombre d’heures de cours
+            <span><span id="hoursValue">15</span> h</span>
+          </label>
+          <input
+            type="range"
+            id="hoursRange"
+            min="10"
+            max="100"
+            step="5"
+            value="15"
+          />
+          <div class="slider-min-max">
+            <span>10h</span>
+            <span>100h</span>
+          </div>
+        </div>
+
+        <div class="slider-row">
+          <label for="scoreRange">
+            Score Tage Mage visé
+            <span><span id="scoreValue">350</span> points</span>
+          </label>
+          <input
+            type="range"
+            id="scoreRange"
+            min="180"
+            max="600"
+            step="5"
+            value="350"
+          />
+          <div class="slider-min-max">
+            <span>180</span>
+            <span>600</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="calculator-results">
+        <div class="grid-2">
+          <!-- Carte coût des heures -->
+          <div class="card result-card">
+            <h3>Coût des heures de cours</h3>
+            <p>Heures choisies : <strong><span id="resHours">15</span> h</strong></p>
+            <p>Prix horaire : <strong>15 €</strong></p>
+            <p>Coût des heures : <strong><span id="baseHoursCost">225 €</span></strong></p>
+          </div>
+
+          <!-- Carte coût total -->
+          <div class="card result-card">
+            <h3>Coût total estimé</h3>
+            <p>Heures de cours : <strong><span id="totalHoursCost">225 €</span></strong></p>
+            <p>Points (rémunération à la réussite) : <strong><span id="successFee">0 €</span></strong></p>
+            <p class="total-number">
+              Total : <span id="totalCost">225 €</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FAQ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-heading heading-level-2">
+        Questions fréquentes
+      </h2>
+
+      <div class="faq-list">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Est-ce que je paye quelque chose si je fais moins de 300 ?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Si ton score reste en dessous de 300 points, tu ne payes que les heures de cours. Aucune rémunération à la réussite n’est ajoutée.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Est-ce que je peux arrêter les cours en cours de route ?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Oui. Si tu paies à l’heure, tu peux arrêter pour les séances futures. Les heures déjà réalisées restent dues.
+            </p>
+            <p>
+              Si tu as pris un forfait prépayé, on fait le point ensemble sur ce qui a déjà été réalisé et sur la suite.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Comment communiquer mon score ?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Une fois que tu as passé ta session de Tage Mage, tu m’envoies ton attestation de score. Le tarif variable est ensuite calculé automatiquement sur ton score.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Et si je ne passe finalement pas le Tage Mage ?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Dans ce cas, tu ne payes que les heures de cours réalisées. Il n’y a pas de partie variable sans passage effectif du test.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-content">
+    <p>© <span id="year"></span> win-win Tage Mage – Tous droits réservés.</p>
+    <a href="mentions-legales.html">Mentions légales</a>
+    <a href="cgv.html">CGV</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

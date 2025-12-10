@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entraînement calcul mental – win-win Tage Mage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-content">
+    <div class="logo">win-win Tage Mage</div>
+    <nav class="main-nav">
+      <a href="index.html">Accueil</a>
+      <a href="offres.html">Offres</a>
+      <a href="ressources.html">Contenu gratuit</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html" class="btn-nav">Contact</a>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="section section-alt">
+    <div class="container">
+      <h1 class="page-title center">Entraînement au calcul mental</h1>
+      <p class="section-subtitle">
+        Accès réservé aux élèves disposant d’un compte. Chaque entraînement contient 50 opérations (additions, soustractions, multiplications, divisions) avec chronomètre.
+      </p>
+
+      <!-- Connexion simple côté front (à sécuriser si tu mets un vrai back-end) -->
+      <div class="card" id="loginCard">
+        <h2>Connexion</h2>
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="loginEmail">E-mail</label>
+            <input type="email" id="loginEmail" required />
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Mot de passe</label>
+            <input type="password" id="loginPassword" required />
+          </div>
+          <button type="submit" class="btn-primary">Se connecter</button>
+          <p class="login-hint">
+            (Pour l’instant, la connexion est gérée côté navigateur uniquement. À sécuriser avec un back-end si tu veux un vrai espace client.)
+          </p>
+          <p id="loginError" class="login-error"></p>
+        </form>
+      </div>
+
+      <!-- Section entraînement, cachée tant qu'on n'est pas "connecté" -->
+      <div class="card" id="trainingSection" style="display:none;">
+        <h2>Entraînement de 50 opérations</h2>
+        <p>
+          Clique sur le bouton pour générer un nouvel entraînement. Le chronomètre démarre dès que tu saisis ta première réponse et s’arrête lorsque la dernière réponse est remplie.
+        </p>
+
+        <div class="training-controls">
+          <button id="newTrainingBtn" class="btn-primary btn-large">Lancer un entraînement</button>
+          <div class="training-timer">
+            Temps écoulé : <span id="trainingTimer">0:00</span>
+          </div>
+        </div>
+
+        <div id="trainingTableContainer"></div>
+
+        <div id="trainingSummary" class="training-summary" style="display:none;">
+          <h3>Résultat</h3>
+          <p>Nombre de réponses correctes : <span id="trainingCorrect"></span> / 50</p>
+          <p>Temps total : <span id="trainingTime"></span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-content">
+    <p>© <span id="year"></span> win-win Tage Mage – Tous droits réservés.</p>
+    <a href="mentions-legales.html">Mentions légales</a>
+    <a href="cgv.html">CGV</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+

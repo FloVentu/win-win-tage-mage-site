@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Espace Winner – win-win Tage Mage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="winner-layout">
+  <aside class="winner-sidebar">
+    <div class="winner-sidebar-header">
+      <h1>Espace winner</h1>
+      <p id="winnerUserName">Ton espace de préparation</p>
+    </div>
+    <nav class="winner-nav">
+      <button data-tab="dashboard" class="active">Dashboard</button>
+      <button data-tab="progress">Mes progrès</button>
+      <button data-tab="subtests">Sous-tests</button>
+      <button data-tab="reports">Compte-rendus</button>
+      <button data-tab="resources">Ressources</button>
+      <button data-tab="todo">To-do & rappels</button>
+      <button data-tab="chat">Chat & questions</button>
+    </nav>
+    <button id="logoutBtn" class="winner-logout">Déconnexion</button>
+  </aside>
+
+  <main class="winner-main">
+    <!-- DASHBOARD -->
+    <section id="tab-dashboard" class="winner-tab active">
+      <h2>Dashboard</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Objectif Tage Mage</h3>
+          <p>Score cible : <strong><span id="dashTargetScore">—</span></strong></p>
+          <p>Écoles visées : <span id="dashSchools">—</span></p>
+        </div>
+        <div class="card">
+          <h3>Prochain cours</h3>
+          <p><span id="dashNextLesson">Aucun cours planifié</span></p>
+        </div>
+        <div class="card">
+          <h3>Heures déjà faites</h3>
+          <p><strong><span id="dashHoursDone">0</span> h</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MES PROGRÈS -->
+    <section id="tab-progress" class="winner-tab">
+      <h2>Mes progrès</h2>
+      <p>Historique simplifié des annales et tests (remplis côté admin).</p>
+      <div id="progressList" class="card"></div>
+    </section>
+
+    <!-- SOUS-TESTS -->
+    <section id="tab-subtests" class="winner-tab">
+      <h2>Sous-tests Tage Mage</h2>
+      <div class="grid-3">
+        <!-- On crée 6 cartes avec niveau + commentaire -->
+        <div class="card subtest-card" data-subtest="calcul">
+          <h3>Calcul</h3>
+          <label>Niveau</label>
+          <select class="subtest-level">
+            <option value="">–</option>
+            <option value="fragile">Fragile</option>
+            <option value="moyen">Moyen</option>
+            <option value="solide">Solide</option>
+          </select>
+          <label>Commentaires</label>
+          <textarea class="subtest-notes" rows="3"></textarea>
+        </div>
+
+        <div class="card subtest-card" data-subtest="logique">
+          <h3>Raisonnement logique</h3>
+          <label>Niveau</label>
+          <select class="subtest-level">
+            <option value="">–</option>
+            <option value="fragile">Fragile</option>
+            <option value="moyen">Moyen</option>
+            <option value="solide">Solide</option>
+          </select>
+          <label>Commentaires</label>
+          <textarea class="subtest-notes" rows="3"></textarea>
+        </div>
+
+        <div class="card subtest-card" data-subtest="conditions">
+          <h3>Conditions minimales</h3>
+          <label>Niveau</label>
+          <select class="subtest-level">
+            <option value="">–</option>
+            <option value="fragile">Fragile</option>
+            <option value="moyen">Moyen</option>
+            <option value="solide">Solide</option>
+          </select>
+          <label>Commentaires</label>
+          <textarea class="subtest-notes" rows="3"></textarea>
+        </div>
+
+        <div class="card subtest-card" data-subtest="verbal">
+          <h3>Logique verbale</h3>
+          <label>Niveau</label>
+          <select class="subtest-level">
+            <option value="">–</option>
+            <option value="fragile">Fragile</option>
+            <option value="moyen">Moyen</option>
+            <option value="solide">Solide</option>
+          </select>
+          <label>Commentaires</label>
+          <textarea class="subtest-notes" rows="3"></textarea>
+        </div>
+
+        <div class="card subtest-card" data-subtest="problemes">
+          <h3>Résolution de problèmes</h3>
+          <label>Niveau</label>
+          <select class="subtest-level">
+            <option value="">–</option>
+            <option value="fragile">Fragile</option>
+            <option value="moyen">Moyen</option>
+            <option value="solide">Solide</option>
+          </select>
+          <label>Commentaires</label>
+          <textarea class="subtest-notes" rows="3"></textarea>
+        </div>
+
+        <div class="card subtest-card" data-subtest="expression">
+          <h3>Expression</h3>
+          <label>Niveau</label>
+          <select class="subtest-level">
+            <option value="">–</option>
+            <option value="fragile">Fragile</option>
+            <option value="moyen">Moyen</option>
+            <option value="solide">Solide</option>
+          </select>
+          <label>Commentaires</label>
+          <textarea class="subtest-notes" rows="3"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPTE-RENDUS -->
+    <section id="tab-reports" class="winner-tab">
+      <h2>Compte-rendus de séances</h2>
+      <div id="reportsList" class="card"></div>
+    </section>
+
+    <!-- RESSOURCES -->
+    <section id="tab-resources" class="winner-tab">
+      <h2>Ressources personnalisées</h2>
+      <div id="userResources" class="card"></div>
+    </section>
+
+    <!-- TODO & RAPPELS -->
+    <section id="tab-todo" class="winner-tab">
+      <h2>To-do & rappels</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>À faire cette semaine</h3>
+          <ul id="todoWeekList"></ul>
+          <form id="todoWeekForm">
+            <input type="text" id="todoWeekInput" placeholder="Nouvelle tâche…" />
+            <button class="btn-secondary">Ajouter</button>
+          </form>
+        </div>
+        <div class="card">
+          <h3>À faire régulièrement</h3>
+          <ul id="todoRegularList"></ul>
+          <form id="todoRegularForm">
+            <input type="text" id="todoRegularInput" placeholder="Nouvelle tâche…" />
+            <button class="btn-secondary">Ajouter</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAT -->
+    <section id="tab-chat" class="winner-tab">
+      <h2>Chat & questions</h2>
+      <form id="chatForm" class="card">
+        <label for="chatSubject">Objet</label>
+        <input type="text" id="chatSubject" />
+
+        <label for="chatMessage">Message</label>
+        <textarea id="chatMessage" rows="4"></textarea>
+
+        <button class="btn-primary">Envoyer</button>
+      </form>
+
+      <h3>Messages envoyés</h3>
+      <div id="chatHistory" class="card"></div>
+    </section>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

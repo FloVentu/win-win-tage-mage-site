@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Connexion élève – win-win Tage Mage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="auth-wrapper">
+  <div class="auth-panel">
+    <div class="auth-info">
+      <h1>Espace utilisateur</h1>
+      <p>
+        Accède à ton Espace winner pour suivre tes heures, tes progrès, tes to-do et échanger directement avec ton coach.
+      </p>
+    </div>
+    <div class="auth-form">
+      <h2>Connexion élève</h2>
+      <form id="userLoginForm">
+        <label for="userEmail">Adresse e-mail</label>
+        <input type="email" id="userEmail" required />
+
+        <label for="userPassword">Mot de passe</label>
+        <input type="password" id="userPassword" required />
+
+        <button type="submit" class="btn-primary full-width">Se connecter</button>
+        <p id="userLoginError" class="login-error"></p>
+      </form>
+      <p class="auth-small">
+        Tu n’as pas encore de compte ? Il est créé après ton inscription aux cours.
+      </p>
+      <p class="auth-small">
+        <a href="admin-login.html">Connexion administrateur</a>
+      </p>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

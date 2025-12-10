@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin – win-win Tage Mage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="admin-layout">
+  <header class="admin-header">
+    <h1>Espace admin</h1>
+    <button id="adminLogout" class="btn-secondary">Déconnexion</button>
+  </header>
+
+  <main class="admin-main">
+    <!-- Création de compte -->
+    <section class="card">
+      <h2>Créer un compte élève</h2>
+      <form id="createUserForm" class="admin-form">
+        <div>
+          <label>Email</label>
+          <input type="email" id="newUserEmail" required />
+        </div>
+        <div>
+          <label>Mot de passe initial</label>
+          <input type="text" id="newUserPassword" required />
+        </div>
+        <div>
+          <label>Nom & prénom</label>
+          <input type="text" id="newUserName" />
+        </div>
+        <div>
+          <label>École / score visés</label>
+          <input type="text" id="newUserTargets" />
+        </div>
+        <button class="btn-primary">Créer le compte</button>
+      </form>
+      <p class="auth-small">
+        Après création, tu envoies simplement par mail à l’élève son e-mail et son mot de passe initial.
+      </p>
+    </section>
+
+    <!-- Liste d'élèves -->
+    <section class="card">
+      <h2>Élèves</h2>
+      <div id="adminUserList"></div>
+    </section>
+
+    <!-- Fiche élève -->
+    <section class="card">
+      <h2>Fiche élève</h2>
+      <div id="adminUserDetail">Sélectionne un élève dans la liste.</div>
+    </section>
+
+    <!-- Calendrier simple -->
+    <section class="card">
+      <h2>Calendrier des cours</h2>
+      <form id="addSessionForm" class="admin-form">
+        <div>
+          <label>Élève (email)</label>
+          <input type="email" id="sessionUserEmail" />
+        </div>
+        <div>
+          <label>Date</label>
+          <input type="date" id="sessionDate" />
+        </div>
+        <div>
+          <label>Heure</label>
+          <input type="time" id="sessionTime" />
+        </div>
+        <button class="btn-secondary">Ajouter un créneau</button>
+      </form>
+      <div id="sessionList"></div>
+    </section>
+
+    <!-- Messages -->
+    <section class="card">
+      <h2>Messages reçus</h2>
+      <div id="adminChatContainer"></div>
+    </section>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

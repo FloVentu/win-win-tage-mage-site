@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ressources gratuites – win-win Tage Mage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-content">
+    <div class="logo">win-win Tage Mage</div>
+    <nav class="main-nav">
+      <a href="index.html">Accueil</a>
+      <a href="offres.html">Offres</a>
+      <a href="ressources.html">Contenu gratuit</a>
+      <a href="blog.html">Blog</a>
+      <a href="login.html" class="btn-nav">Espace utilisateur</a>
+      <a href="contact.html" class="btn-nav-secondary">Contact</a>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main>
+  <!-- 1. TEST BLANC EN PREMIER -->
+  <section class="section section-alt">
+    <div class="container">
+      <h1 class="page-title center">Test blanc 15 questions</h1>
+      <p class="section-subtitle text-justify">
+        Questions tirées au hasard parmi plusieurs sous-tests (logique, calcul, conditions minimales, logique verbale) pour découvrir le test en conditions réelles.
+      </p>
+
+      <div class="card" id="testIntro">
+        <h2>Test blanc en ligne</h2>
+        <p>Teste-toi en conditions réelles avec un test blanc de 15 questions.</p>
+        <div class="test-actions">
+          <button id="startTestBtn" class="btn-primary btn-large">Lancer le test</button>
+        </div>
+      </div>
+
+      <div class="card" id="testContainer" style="display:none;">
+        <div class="test-header">
+          <h2>Test en cours</h2>
+          <p>Temps restant : <span id="timer"></span></p>
+        </div>
+        <div id="questionContainer"></div>
+        <div class="test-actions">
+          <button id="nextQuestionBtn" class="btn-primary btn-large">Question suivante</button>
+        </div>
+      </div>
+
+      <div class="card" id="resultsContainer" style="display:none;">
+        <h2>Résultats du test</h2>
+        <p>Score : <strong><span id="scoreResult"></span> / 15</strong></p>
+        <h3>Correction</h3>
+        <div id="correctionsList"></div>
+        <h3>Recommandation d’accompagnement</h3>
+        <p id="hoursRecommendation"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. RESSOURCES GRATUITES EN DESSOUS -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-heading heading-level-2">Ressources gratuites pour t’aider à démarrer</h2>
+      <p class="section-subtitle">
+        Commence ta préparation avec des outils gratuits : checklist, fiche méthodo, mini-quiz, planning…
+      </p>
+
+      <div class="grid-3">
+        <!-- Carte 1 : Checklist -->
+        <div class="card">
+          <div class="card-body">
+            <h3>Checklist de préparation</h3>
+            <p>
+              Checklist pour ne rien oublier : inscription, choix des dates, organisation des semaines, répartition des sous-tests.
+            </p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-secondary full-width">Télécharger</button>
+          </div>
+        </div>
+
+        <!-- Carte 2 : Fiche méthodo -->
+        <div class="card">
+          <div class="card-body">
+            <h3>Fiche méthodo Tage Mage</h3>
+            <p>
+              Récap des principes de méthode : gestion du temps, priorités par sous-test, erreurs classiques à éviter.
+            </p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-secondary full-width">Télécharger</button>
+          </div>
+        </div>
+
+        <!-- Carte 3 : Planning 4 semaines -->
+        <div class="card">
+          <div class="card-body">
+            <h3>Planning type sur 4 semaines</h3>
+            <p>
+              Exemple de planning sur un mois, avec répartition des séances, annales et temps d’analyse.
+            </p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-secondary full-width">Télécharger</button>
+          </div>
+        </div>
+
+        <!-- Carte 4 : Entraînement calcul mental -->
+        <div class="card">
+          <div class="card-body">
+            <h3>Entraînement au calcul mental</h3>
+            <p>
+              Dix feuilles de calcul mental prêtes à imprimer, pour travailler les opérations simples (additions, soustractions, multiplications, divisions).
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="feuilles_calcul_mental_winwin.pdf" class="btn-secondary full-width">Télécharger (PDF)</a>
+          </div>
+        </div>
+
+        <!-- Carte 5 : Ressources recommandées -->
+        <div class="card">
+          <div class="card-body">
+            <h3>Ressources recommandées</h3>
+            <p>
+              Une sélection de livres, vidéos, articles et supports externes que je recommande pour approfondir ta préparation au Tage Mage et à ton dossier.
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="ressources-selection.html" class="btn-secondary full-width">
+              Voir les recommandations
+            </a>
+          </div>
+        </div>
+
+ <!-- Carte 6 : Entraînement complet -->
+  <div class="card">
+    <div class="card-body">
+      <h3>Entraînement complet</h3>
+      <p>
+        Accède à l’ensemble des outils d’entraînement personnalisés : calcul mental avancé,
+        suivi des scores, progression, to-do list et plus encore dans l’Espace Winner.
+      </p>
+    </div>
+    <div class="card-footer">
+      <a href="login.html" id="fullTrainingBtn" class="btn-secondary full-width">
+        Se connecter pour commencer
+      </a>
+    </div>
+  </div>
+ </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-content">
+    <p>© <span id="year"></span> win-win Tage Mage – Tous droits réservés.</p>
+    <a href="mentions-legales.html">Mentions légales</a>
+    <a href="cgv.html">CGV</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
